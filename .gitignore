@@ -1,0 +1,13 @@
+# generated data (recreate with the scripts)
+data/
+outputs_step4/
+powerbi_data/
+
+# editor / local settings
+.vscode/
+*.session.sql
+
+# python
+__pycache__/
+*.pyc
+.venv/
